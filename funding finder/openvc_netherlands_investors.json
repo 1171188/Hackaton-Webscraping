@@ -1,0 +1,195 @@
+[
+  {
+    "name": "FounderFuel.vc VC firm",
+    "soort": "",
+    "check_size": "$75k to $75k",
+    "funding_stages": [
+      "1. Idea or Patent",
+      "2. Prototype",
+      "+1"
+    ],
+    "funding_requirement": "We invest in early-stage international founders based in the Netherlands"
+  },
+  {
+    "name": "Round One Ventures VC firm",
+    "soort": "",
+    "check_size": "$25k to $100k",
+    "funding_stages": [
+      "1. Idea or Patent",
+      "3. Early Revenue"
+    ],
+    "funding_requirement": "We invest in student startups"
+  },
+  {
+    "name": "Innovatiefonds Noord-H... VC firm",
+    "soort": "",
+    "check_size": "$50k to $400k",
+    "funding_stages": [
+      "1. Idea or Patent"
+    ],
+    "funding_requirement": "We invest in founding teams with strong expertise, experience, and networks in their respective fields. Our focus is on..."
+  },
+  {
+    "name": "ROM Utrecht Region VC firm",
+    "soort": "",
+    "check_size": "N/A",
+    "funding_stages": [
+      "3. Early Revenue",
+      "4. Scaling"
+    ],
+    "funding_requirement": "We invest in digital, health, and sustainability businesses."
+  },
+  {
+    "name": "Healthy.Capital VC firm",
+    "soort": "",
+    "check_size": "N/A",
+    "funding_stages": [
+      "3. Early Revenue"
+    ],
+    "funding_requirement": "We invest in health."
+  },
+  {
+    "name": "PDENH PE fund",
+    "soort": "PE fund",
+    "check_size": "N/A",
+    "funding_stages": [
+      "3. Early Revenue",
+      "4. Scaling",
+      "+1"
+    ],
+    "funding_requirement": "We invest as a generalist investment management firm, specializing in various investment..."
+  },
+  {
+    "name": "Arches Capital Angel network",
+    "soort": "Angel network",
+    "check_size": "N/A",
+    "funding_stages": [
+      "2. Prototype",
+      "3. Early Revenue",
+      "+1"
+    ],
+    "funding_requirement": "We invest in companies."
+  },
+  {
+    "name": "Disruptive Technology ... VC firm",
+    "soort": "",
+    "check_size": "N/A",
+    "funding_stages": [
+      "3. Early Revenue",
+      "4. Scaling"
+    ],
+    "funding_requirement": "We invest in disruptive technology."
+  },
+  {
+    "name": "Netsam Participaties B... VC firm",
+    "soort": "",
+    "check_size": "N/A",
+    "funding_stages": [
+      "3. Early Revenue"
+    ],
+    "funding_requirement": "We invest in IT and innovation-driven companies, focusing on artificial intelligence, blockchain, fintech, and..."
+  },
+  {
+    "name": "Brooklyn Ventures Angel network",
+    "soort": "Angel network",
+    "check_size": "N/A",
+    "funding_stages": [
+      "3. Early Revenue",
+      "4. Scaling"
+    ],
+    "funding_requirement": "We invest in various companies."
+  },
+  {
+    "name": "Block Party VC firm",
+    "soort": "",
+    "check_size": "N/A",
+    "funding_stages": [
+      "3. Early Revenue"
+    ],
+    "funding_requirement": "We invest in tech."
+  },
+  {
+    "name": "ROM InWest VC firm",
+    "soort": "",
+    "check_size": "N/A",
+    "funding_stages": [
+      "3. Early Revenue",
+      "4. Scaling"
+    ],
+    "funding_requirement": "We invest in strengthening the regional and circular economy."
+  },
+  {
+    "name": "The Hatch Firm VC firm",
+    "soort": "",
+    "check_size": "N/A",
+    "funding_stages": [
+      "3. Early Revenue",
+      "4. Scaling"
+    ],
+    "funding_requirement": "We invest in early-stage ventures within the online and mobile sectors."
+  },
+  {
+    "name": "Timeless Investments Family office",
+    "soort": "Family office",
+    "check_size": "N/A",
+    "funding_stages": [
+      "3. Early Revenue",
+      "4. Scaling"
+    ],
+    "funding_requirement": "We invest across various sectors."
+  },
+  {
+    "name": "PMH Investments PE fund",
+    "soort": "PE fund",
+    "check_size": "N/A",
+    "funding_stages": [
+      "3. Early Revenue"
+    ],
+    "funding_requirement": "We invest as a private equity firm."
+  },
+  {
+    "name": "Social Impact Fonds Ro... VC firm",
+    "soort": "",
+    "check_size": "N/A",
+    "funding_stages": [
+      "3. Early Revenue"
+    ],
+    "funding_requirement": "We invest in companies addressing social challenges through impact investing."
+  },
+  {
+    "name": "Salamander Investment ... VC firm",
+    "soort": "",
+    "check_size": "N/A",
+    "funding_stages": [
+      "3. Early Revenue"
+    ],
+    "funding_requirement": "We invest in early stage startups."
+  },
+  {
+    "name": "Smile Invest PE fund",
+    "soort": "PE fund",
+    "check_size": "N/A",
+    "funding_stages": [
+      "5. Growth"
+    ],
+    "funding_requirement": "We invest in various companies."
+  },
+  {
+    "name": "Antea Participaties VC firm",
+    "soort": "",
+    "check_size": "N/A",
+    "funding_stages": [
+      "4. Scaling"
+    ],
+    "funding_requirement": "We invest in a broad range of companies."
+  },
+  {
+    "name": "Sparkalis Corporate VC",
+    "soort": "Corporate VC",
+    "check_size": "N/A",
+    "funding_stages": [
+      "3. Early Revenue"
+    ],
+    "funding_requirement": "We invest in innovative ventures."
+  }
+]
